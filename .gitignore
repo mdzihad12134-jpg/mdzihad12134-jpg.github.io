@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+
+# Build output (built automatically by GitHub Actions)
+dist/
+
+# Logs & OS files
+*.log
+.DS_Store
+.env
+.env.*
+.vscode/
+
+# Unused draft placeholder images from initial scaffold
+public/images/portrait-client-1.jpg
+public/images/portrait-client-2.jpg
+public/images/portrait-owner.jpg
+public/images/project-aether.jpg
+public/images/project-kinetix.jpg
+public/images/project-lumen.jpg
+public/images/project-novapay.jpg
+public/images/project-orbit.jpg
+public/images/project-veloce.jpg
